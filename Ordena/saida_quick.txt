@@ -1,0 +1,1000 @@
+00192642 000.0 SP PIRACICABA                                         ECONOMIA                      
+00219369 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00359395 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00233310 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00029032 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00368544 000.0 SP GUARULHOS                                          GEOGRAFIA                     
+00171626 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00340204 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00470877 000.0 MT TANGARA DA SERRA                                   LETRAS                        
+00180013 000.0 MS CASSILANDIA                                        ADMINISTRACAO                 
+00008503 000.0 MT PONTES E LACERDA                                   LETRAS                        
+00412790 000.0 MT CUIABA                                             ADMINISTRACAO                 
+00104756 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00421271 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00377151 000.0 SP GUARULHOS                                          GEOGRAFIA                     
+00437940 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00387751 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00190104 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00291125 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00282742 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00199365 000.0 MT TANGARA DA SERRA                                   LETRAS                        
+00186748 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00193552 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00161025 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00092942 000.0 SP RIBEIRAO PRETO                                     ECONOMIA                      
+00405996 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00057462 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00038247 000.0 SP GUARULHOS                                          GEOGRAFIA                     
+00034568 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00304633 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00159222 000.0 MT SINOP                                              LETRAS                        
+00322508 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00055876 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00197944 000.0 MA SAO LUIS                                           ADMINISTRACAO                 
+00059573 000.0 MT CUIABA                                             ADMINISTRACAO                 
+00245291 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00380004 000.0 MT TANGARA DA SERRA                                   LETRAS                        
+00151750 000.0 MT PRIMAVERA DO LESTE                                 ADMINISTRACAO                 
+00370724 000.0 MT CUIABA                                             ADMINISTRACAO                 
+00051059 000.0 SP RIBEIRAO PRETO                                     ECONOMIA                      
+00358670 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00252969 000.0 MT SINOP                                              LETRAS                        
+00423855 000.0 MT CUIABA                                             ADMINISTRACAO                 
+00336115 000.0 MA SAO LUIS                                           ADMINISTRACAO                 
+00392906 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00340233 000.0 MT SINOP                                              LETRAS                        
+00349075 000.0 MT CACERES                                            LETRAS                        
+00328196 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00012297 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00003839 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00329248 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00211244 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00223430 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00201469 000.0 RN NATAL                                              LETRAS                        
+00207334 000.0 MT CUIABA                                             ADMINISTRACAO                 
+00443411 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00272270 000.0 RO PORTO VELHO                                        ECONOMIA                      
+00095268 000.0 RN NATAL                                              LETRAS                        
+00086833 000.0 RN NATAL                                              LETRAS                        
+00236901 000.0 RN NATAL                                              LETRAS                        
+00289924 000.0 RN NATAL                                              LETRAS                        
+00057202 000.0 MT AGUA BOA                                           ADMINISTRACAO                 
+00013194 000.0 SP SAO PAULO                                          ECONOMIA                      
+00423423 000.0 MA SAO LUIS                                           ADMINISTRACAO                 
+00141474 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00101156 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00324533 000.0 RN NATAL                                              LETRAS                        
+00239419 000.0 MT CUIABA                                             ADMINISTRACAO                 
+00218295 000.0 MA SAO LUIS                                           ADMINISTRACAO                 
+00181288 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00129551 000.0 MA SAO LUIS                                           ADMINISTRACAO                 
+00055103 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00462903 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00304149 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00044642 000.0 RO PORTO VELHO                                        ECONOMIA                      
+00278191 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00047161 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00055021 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00206588 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00318501 000.0 RN NATAL                                              LETRAS                        
+00114942 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00328799 000.0 SP RIBEIRAO PRETO                                     ECONOMIA                      
+00323506 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00306676 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00365227 000.0 RJ RIO DE JANEIRO                                     CIENCIAS CONTABEIS            
+00232476 000.0 RJ RIO DE JANEIRO                                     CIENCIAS CONTABEIS            
+00382035 000.0 MA SAO LUIS                                           ADMINISTRACAO                 
+00470753 000.0 SP SAO PAULO                                          ECONOMIA                      
+00462788 000.0 PB PATOS                                              GEOGRAFIA                     
+00448923 000.0 RJ RIO DE JANEIRO                                     ADMINISTRACAO                 
+00177190 000.0 GO GOIATUBA                                           ADMINISTRACAO                 
+00246810 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00216516 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00048003 000.0 RN NATAL                                              LETRAS                        
+00470608 000.0 RJ RIO DE JANEIRO                                     CIENCIAS CONTABEIS            
+00047497 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00082008 000.0 GO GOIATUBA                                           ADMINISTRACAO                 
+00301072 000.0 RJ RIO DE JANEIRO                                     ADMINISTRACAO                 
+00342271 000.0 RJ RIO DE JANEIRO                                     ADMINISTRACAO                 
+00395466 000.0 GO GOIATUBA                                           ADMINISTRACAO                 
+00141250 000.0 RN NATAL                                              LETRAS                        
+00413578 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00147162 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00343854 000.0 RJ RIO DE JANEIRO                                     ADMINISTRACAO                 
+00169748 000.0 RJ RIO DE JANEIRO                                     ADMINISTRACAO                 
+00017275 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00017070 000.0 RN NATAL                                              LETRAS                        
+00145040 000.0 RJ RIO DE JANEIRO                                     ADMINISTRACAO                 
+00093435 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00067493 000.0 GO GOIATUBA                                           ADMINISTRACAO                 
+00260927 000.0 GO GOIATUBA                                           ADMINISTRACAO                 
+00187646 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00029702 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00304291 000.0 GO GOIATUBA                                           ADMINISTRACAO                 
+00255349 000.0 GO GOIATUBA                                           ADMINISTRACAO                 
+00002663 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00453180 000.0 GO GOIATUBA                                           ADMINISTRACAO                 
+00362663 000.0 RJ RIO DE JANEIRO                                     ADMINISTRACAO                 
+00267431 000.0 MG LAVRAS                                             ADMINISTRACAO                 
+00075512 000.0 RJ RIO DE JANEIRO                                     ADMINISTRACAO                 
+00116613 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00122788 000.0 RJ NITEROI                                            CIENCIAS CONTABEIS            
+00416999 000.0 RJ BARRA MANSA                                        CIENCIAS CONTABEIS            
+00365016 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00410408 000.0 RJ BARRA MANSA                                        CIENCIAS CONTABEIS            
+00106150 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00188944 000.0 RN NATAL                                              LETRAS                        
+00426057 000.0 RN NATAL                                              LETRAS                        
+00144473 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00401359 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00180826 000.0 MG GOVERNADOR VALADARES                               CIENCIAS CONTABEIS            
+00467949 000.0 MG GOVERNADOR VALADARES                               CIENCIAS CONTABEIS            
+00418055 000.0 MG GOVERNADOR VALADARES                               CIENCIAS CONTABEIS            
+00072808 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00225113 000.0 GO LUZIANIA                                           ADMINISTRACAO                 
+00178641 000.0 SC CHAPECO                                            GEOGRAFIA                     
+00448875 000.0 MG GOVERNADOR VALADARES                               CIENCIAS CONTABEIS            
+00170777 000.0 GO LUZIANIA                                           ADMINISTRACAO                 
+00454736 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00422399 000.0 MG GOVERNADOR VALADARES                               CIENCIAS CONTABEIS            
+00230865 000.0 GO LUZIANIA                                           ADMINISTRACAO                 
+00150199 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00056121 000.0 SP SAO PAULO                                          ECONOMIA                      
+00360632 000.0 RN NATAL                                              LETRAS                        
+00161149 000.0 GO LUZIANIA                                           ADMINISTRACAO                 
+00036915 000.0 SP SAO PAULO                                          ECONOMIA                      
+00125927 000.0 RO PORTO VELHO                                        ECONOMIA                      
+00450138 000.0 GO LUZIANIA                                           ADMINISTRACAO                 
+00189995 000.0 GO LUZIANIA                                           ADMINISTRACAO                 
+00194345 000.0 MG GOVERNADOR VALADARES                               CIENCIAS CONTABEIS            
+00005159 000.0 MG GOVERNADOR VALADARES                               CIENCIAS CONTABEIS            
+00080879 000.0 AL PALMEIRA DOS INDIOS                                GEOGRAFIA                     
+00366787 000.0 GO LUZIANIA                                           ADMINISTRACAO                 
+00207242 000.0 GO LUZIANIA                                           ADMINISTRACAO                 
+00358889 000.0 MG GOVERNADOR VALADARES                               CIENCIAS CONTABEIS            
+00258625 000.0 MG GOVERNADOR VALADARES                               CIENCIAS CONTABEIS            
+00390732 000.0 GO LUZIANIA                                           ADMINISTRACAO                 
+00219783 000.0 MG GOVERNADOR VALADARES                               CIENCIAS CONTABEIS            
+00221890 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00123008 000.0 GO LUZIANIA                                           ADMINISTRACAO                 
+00372841 000.0 GO LUZIANIA                                           ADMINISTRACAO                 
+00201374 000.0 RO PORTO VELHO                                        ECONOMIA                      
+00179146 000.0 GO LUZIANIA                                           ADMINISTRACAO                 
+00085384 000.0 RN NATAL                                              LETRAS                        
+00076202 000.0 RN NATAL                                              LETRAS                        
+00274067 000.0 GO LUZIANIA                                           ADMINISTRACAO                 
+00271268 000.0 MG GOVERNADOR VALADARES                               CIENCIAS CONTABEIS            
+00415636 000.0 GO LUZIANIA                                           ADMINISTRACAO                 
+00420991 000.0 MT BARRA DO GARCAS                                    ADMINISTRACAO                 
+00450572 000.0 MT BARRA DO GARCAS                                    ADMINISTRACAO                 
+00434322 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00028782 000.0 DF BRASILIA                                           ECONOMIA                      
+00450923 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00118837 000.0 DF BRASILIA                                           ECONOMIA                      
+00397124 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00428063 000.0 DF BRASILIA                                           ECONOMIA                      
+00232305 000.0 RN NATAL                                              LETRAS                        
+00204437 000.0 SP SAO PAULO                                          ECONOMIA                      
+00215861 000.0 DF BRASILIA                                           ECONOMIA                      
+00301646 000.0 MG ITUIUTABA                                          CIENCIAS CONTABEIS            
+00273870 000.0 SP OLIMPIA                                            ADMINISTRACAO                 
+00002894 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00383519 000.0 MG ITUIUTABA                                          CIENCIAS CONTABEIS            
+00407395 000.0 MG ITUIUTABA                                          CIENCIAS CONTABEIS            
+00278118 000.0 DF BRASILIA                                           ECONOMIA                      
+00131003 000.0 SP SAO PAULO                                          ECONOMIA                      
+00340598 000.0 MG ITUIUTABA                                          CIENCIAS CONTABEIS            
+00119133 000.0 SP SANTOS                                             CIENCIAS CONTABEIS            
+00253875 000.0 DF BRASILIA                                           ECONOMIA                      
+00441790 000.0 SP SAO PAULO                                          ECONOMIA                      
+00226452 000.0 SP SANTOS                                             CIENCIAS CONTABEIS            
+00346526 000.0 SP SANTOS                                             CIENCIAS CONTABEIS            
+00247909 000.0 SP SAO PAULO                                          ECONOMIA                      
+00297845 000.0 SP SANTOS                                             CIENCIAS CONTABEIS            
+00178541 000.0 RN NATAL                                              LETRAS                        
+00219507 000.0 MG CURVELO                                            ADMINISTRACAO                 
+00249526 000.0 SP SANTOS                                             CIENCIAS CONTABEIS            
+00174330 000.0 SP SANTOS                                             CIENCIAS CONTABEIS            
+00076641 000.0 RN NATAL                                              LETRAS                        
+00026226 000.0 RN NATAL                                              LETRAS                        
+00457898 000.0 SP SANTOS                                             CIENCIAS CONTABEIS            
+00275286 000.0 SP SANTOS                                             CIENCIAS CONTABEIS            
+00286508 000.0 SP SAO PAULO                                          ECONOMIA                      
+00007724 000.0 RN NATAL                                              LETRAS                        
+00161889 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00435869 000.0 RN NATAL                                              LETRAS                        
+00229268 000.0 SP SAO PAULO                                          ECONOMIA                      
+00309952 000.0 RN NATAL                                              LETRAS                        
+00356420 000.0 SP SANTOS                                             CIENCIAS CONTABEIS            
+00332894 000.0 DF BRASILIA                                           ECONOMIA                      
+00433421 000.0 SP SANTOS                                             CIENCIAS CONTABEIS            
+00166148 000.0 RN NATAL                                              LETRAS                        
+00461790 000.0 RN NATAL                                              LETRAS                        
+00448088 000.0 SP SAO PAULO                                          ECONOMIA                      
+00374377 000.0 DF BRASILIA                                           ECONOMIA                      
+00090255 000.0 SP SAO PAULO                                          ECONOMIA                      
+00255456 000.0 SP SANTOS                                             CIENCIAS CONTABEIS            
+00271538 000.0 RN NATAL                                              LETRAS                        
+00395120 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00443016 000.0 SC ARARANGUA                                          CIENCIAS CONTABEIS            
+00034604 000.0 SP BIRIGUI                                            ADMINISTRACAO                 
+00194986 000.0 SP RIBEIRAO PRETO                                     ECONOMIA                      
+00259213 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00060942 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00115212 000.0 SC TUBARAO                                            CIENCIAS CONTABEIS            
+00035541 000.0 SP PIRACICABA                                         ECONOMIA                      
+00397275 000.0 SC ARARANGUA                                          CIENCIAS CONTABEIS            
+00106838 000.0 RN NATAL                                              LETRAS                        
+00062048 000.0 RN NATAL                                              LETRAS                        
+00147632 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00312343 000.0 DF BRASILIA                                           ECONOMIA                      
+00004187 000.0 SC PALHOCA                                            CIENCIAS CONTABEIS            
+00442116 000.0 PI TERESINA                                           ADMINISTRACAO                 
+00127298 000.0 RN NATAL                                              LETRAS                        
+00180458 000.0 DF BRASILIA                                           ECONOMIA                      
+00002752 000.0 RJ VOLTA REDONDA                                      CIENCIAS CONTABEIS            
+00240794 000.0 RO VILHENA                                            ADMINISTRACAO                 
+00185580 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00381641 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00195621 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00418139 000.0 PR CORNELIO PROCOPIO                                  LETRAS                        
+00119390 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00036046 000.0 RO VILHENA                                            ADMINISTRACAO                 
+00103913 000.0 PE ARARIPINA                                          LETRAS                        
+00084421 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00414089 000.0 DF BRASILIA                                           CIENCIAS CONTABEIS            
+00156211 000.0 SP SAO PAULO                                          ECONOMIA                      
+00450749 000.0 PE ARARIPINA                                          LETRAS                        
+00442513 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00311995 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00181191 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00159891 000.0 PE ARARIPINA                                          LETRAS                        
+00149354 000.0 RJ VOLTA REDONDA                                      CIENCIAS CONTABEIS            
+00215933 000.0 RJ VOLTA REDONDA                                      CIENCIAS CONTABEIS            
+00250686 000.0 BA SALVADOR                                           CIENCIAS CONTABEIS            
+00257504 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00339589 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00231899 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00369658 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00068612 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00142673 000.0 RJ VOLTA REDONDA                                      CIENCIAS CONTABEIS            
+00397414 000.0 SP SAO PAULO                                          ECONOMIA                      
+00267344 000.0 RO GUAJARA-MIRIM                                      LETRAS                        
+00409761 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00275658 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00471436 000.0 RO PORTO VELHO                                        LETRAS                        
+00243784 000.0 RO VILHENA                                            LETRAS                        
+00059178 000.0 RO GUAJARA-MIRIM                                      LETRAS                        
+00034050 000.0 SE SAO CRISTOVAO                                      ADMINISTRACAO                 
+00144493 000.0 RO ROLIM DE MOURA                                     LETRAS                        
+00465329 000.0 RO VILHENA                                            LETRAS                        
+00183533 000.0 BA SALVADOR                                           CIENCIAS CONTABEIS            
+00408365 000.0 BA SALVADOR                                           CIENCIAS CONTABEIS            
+00453078 000.0 SE SAO CRISTOVAO                                      ADMINISTRACAO                 
+00425865 000.0 RO PORTO VELHO                                        LETRAS                        
+00056332 000.0 BA SALVADOR                                           CIENCIAS CONTABEIS            
+00376549 000.0 SP RIBEIRAO PRETO                                     ECONOMIA                      
+00210512 000.0 RO GUAJARA-MIRIM                                      LETRAS                        
+00376636 000.0 AL ARAPIRACA                                          CIENCIAS CONTABEIS            
+00319412 000.0 SP SAO PAULO                                          ECONOMIA                      
+00143295 000.0 AL ARAPIRACA                                          CIENCIAS CONTABEIS            
+00109336 000.0 DF BRASILIA                                           ECONOMIA                      
+00074929 000.0 SP PIRACICABA                                         ECONOMIA                      
+00163281 000.0 AP MACAPA                                             ADMINISTRACAO                 
+00276455 000.0 AP MACAPA                                             ADMINISTRACAO                 
+00302980 000.0 AP MACAPA                                             ADMINISTRACAO                 
+00037637 000.0 RO VILHENA                                            LETRAS                        
+00318261 000.0 RO GUAJARA-MIRIM                                      LETRAS                        
+00266673 000.0 RO VILHENA                                            LETRAS                        
+00218130 000.0 RO VILHENA                                            LETRAS                        
+00022952 000.0 SE SAO CRISTOVAO                                      ADMINISTRACAO                 
+00124173 000.0 RO GUAJARA-MIRIM                                      LETRAS                        
+00283054 000.0 SE SAO CRISTOVAO                                      ADMINISTRACAO                 
+00392225 000.0 SP SAO PAULO                                          ECONOMIA                      
+00242022 000.0 RO GUAJARA-MIRIM                                      LETRAS                        
+00382935 000.0 RO GUAJARA-MIRIM                                      LETRAS                        
+00414095 000.0 RO VILHENA                                            LETRAS                        
+00298693 000.0 AP MACAPA                                             ADMINISTRACAO                 
+00442203 000.0 RO GUAJARA-MIRIM                                      LETRAS                        
+00435753 000.0 SE SAO CRISTOVAO                                      ADMINISTRACAO                 
+00038158 000.0 AP MACAPA                                             ADMINISTRACAO                 
+00001326 000.0 SP SAO PAULO                                          ECONOMIA                      
+00115699 000.0 RO PORTO VELHO                                        LETRAS                        
+00379830 000.0 DF BRASILIA                                           ECONOMIA                      
+00172971 000.0 AP MACAPA                                             ADMINISTRACAO                 
+00032997 000.0 SE SAO CRISTOVAO                                      ADMINISTRACAO                 
+00454010 000.0 SP GUARULHOS                                          CIENCIAS CONTABEIS            
+00061261 000.0 SP GUARULHOS                                          CIENCIAS CONTABEIS            
+00431887 000.0 RO VILHENA                                            LETRAS                        
+00078064 000.0 AP MACAPA                                             ADMINISTRACAO                 
+00380371 000.0 SP RIBEIRAO PRETO                                     ECONOMIA                      
+00284470 000.0 DF BRASILIA                                           ECONOMIA                      
+00359959 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00191489 000.0 BA SALVADOR                                           CIENCIAS CONTABEIS            
+00148977 000.0 MS CAMPO GRANDE                                       ADMINISTRACAO                 
+00032694 000.0 RO GUAJARA-MIRIM                                      LETRAS                        
+00000648 000.0 MS CAMPO GRANDE                                       ADMINISTRACAO                 
+00027540 000.0 RO GUAJARA-MIRIM                                      LETRAS                        
+00341545 000.0 MS CAMPO GRANDE                                       ADMINISTRACAO                 
+00367644 000.0 SE SAO CRISTOVAO                                      ADMINISTRACAO                 
+00230537 000.0 SE SAO CRISTOVAO                                      ADMINISTRACAO                 
+00417534 000.0 SE SAO CRISTOVAO                                      ADMINISTRACAO                 
+00147302 000.0 RO ROLIM DE MOURA                                     LETRAS                        
+00461082 000.0 SE SAO CRISTOVAO                                      ADMINISTRACAO                 
+00456770 000.0 SC CRICIUMA                                           CIENCIAS CONTABEIS            
+00389968 000.0 MT PONTES E LACERDA                                   LETRAS                        
+00406928 000.0 PR FOZ DO IGUACU                                      ADMINISTRACAO                 
+00269068 000.0 MS DOURADOS                                           LETRAS                        
+00343292 000.0 MS AQUIDAUANA                                         LETRAS                        
+00036022 000.0 PR FOZ DO IGUACU                                      ADMINISTRACAO                 
+00335070 000.0 SC CRICIUMA                                           CIENCIAS CONTABEIS            
+00333211 000.0 MS TRES LAGOAS                                        LETRAS                        
+00258114 000.0 MS DOURADOS                                           LETRAS                        
+00140248 000.0 MS DOURADOS                                           LETRAS                        
+00370976 000.0 SE SAO CRISTOVAO                                      ADMINISTRACAO                 
+00409504 000.0 SC CRICIUMA                                           CIENCIAS CONTABEIS            
+00448511 000.0 MS CORUMBA                                            LETRAS                        
+00113723 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00159017 000.0 SP SAO PAULO                                          ECONOMIA                      
+00466587 000.0 SC CRICIUMA                                           CIENCIAS CONTABEIS            
+00023239 000.0 SC CRICIUMA                                           CIENCIAS CONTABEIS            
+00418567 000.0 PR FOZ DO IGUACU                                      ADMINISTRACAO                 
+00063220 000.0 MS DOURADOS                                           LETRAS                        
+00468525 000.0 MS DOURADOS                                           LETRAS                        
+00326566 000.0 DF BRASILIA                                           ECONOMIA                      
+00178044 000.0 MT PONTES E LACERDA                                   LETRAS                        
+00038118 000.0 PR FOZ DO IGUACU                                      ADMINISTRACAO                 
+00154338 000.0 MS AQUIDAUANA                                         LETRAS                        
+00458349 000.0 MS CAMPO GRANDE                                       LETRAS                        
+00259830 000.0 PR FOZ DO IGUACU                                      ADMINISTRACAO                 
+00334947 000.0 SP SAO PAULO                                          ECONOMIA                      
+00078506 000.0 AM MANAUS                                             ADMINISTRACAO                 
+00319878 000.0 MS DOURADOS                                           LETRAS                        
+00149605 000.0 MS DOURADOS                                           LETRAS                        
+00030417 000.0 MS AQUIDAUANA                                         LETRAS                        
+00306408 000.0 MS CAMPO GRANDE                                       LETRAS                        
+00327212 000.0 MS AQUIDAUANA                                         LETRAS                        
+00265166 000.0 PR FOZ DO IGUACU                                      ADMINISTRACAO                 
+00367498 000.0 PR FOZ DO IGUACU                                      ADMINISTRACAO                 
+00429704 000.0 MS DOURADOS                                           LETRAS                        
+00428244 000.0 PR FOZ DO IGUACU                                      ADMINISTRACAO                 
+00158615 000.0 MS CAMPO GRANDE                                       LETRAS                        
+00108577 000.0 PR FOZ DO IGUACU                                      ADMINISTRACAO                 
+00035952 000.0 MS CORUMBA                                            LETRAS                        
+00235557 000.0 SP SAO PAULO                                          ECONOMIA                      
+00321404 000.0 SP SAO PAULO                                          ECONOMIA                      
+00028112 000.0 SP SAO PAULO                                          ECONOMIA                      
+00359796 000.0 MS CORUMBA                                            LETRAS                        
+00217001 000.0 PR FOZ DO IGUACU                                      ADMINISTRACAO                 
+00136049 000.0 AM MANAUS                                             ADMINISTRACAO                 
+00159186 000.0 AM MANAUS                                             ADMINISTRACAO                 
+00321556 000.0 MS DOURADOS                                           LETRAS                        
+00155086 000.0 PR FOZ DO IGUACU                                      ADMINISTRACAO                 
+00411832 000.0 BA VITORIA DA CONQUISTA                               LETRAS                        
+00224855 000.0 RJ TERESOPOLIS                                        CIENCIAS CONTABEIS            
+00313335 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00119120 000.0 PR FOZ DO IGUACU                                      ADMINISTRACAO                 
+00434617 000.0 BA VITORIA DA CONQUISTA                               LETRAS                        
+00166094 000.0 SP SAO PAULO                                          ECONOMIA                      
+00159498 000.0 DF BRASILIA                                           ECONOMIA                      
+00204308 000.0 DF BRASILIA                                           ECONOMIA                      
+00061724 000.0 BA VITORIA DA CONQUISTA                               LETRAS                        
+00127366 000.0 BA VITORIA DA CONQUISTA                               LETRAS                        
+00224773 000.0 PR FOZ DO IGUACU                                      ADMINISTRACAO                 
+00112628 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00068444 000.0 DF BRASILIA                                           ECONOMIA                      
+00344898 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00199010 000.0 PR UNIAO DA VITORIA                                   LETRAS                        
+00393552 000.0 CE SOBRAL                                             CIENCIAS BIOLOGICAS           
+00454165 000.0 PR UNIAO DA VITORIA                                   LETRAS                        
+00021239 000.0 AM MANAUS                                             ADMINISTRACAO                 
+00030293 000.0 AM MANAUS                                             ADMINISTRACAO                 
+00004633 000.0 PR UNIAO DA VITORIA                                   LETRAS                        
+00410119 000.0 PE BELO JARDIM                                        LETRAS                        
+00095347 000.0 SP RIBEIRAO PRETO                                     ECONOMIA                      
+00209285 000.0 PE BELO JARDIM                                        LETRAS                        
+00050056 000.0 PE BELO JARDIM                                        LETRAS                        
+00438817 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00408925 000.0 SP SAO PAULO                                          ECONOMIA                      
+00441952 000.0 MG CORONEL FABRICIANO                                 ADMINISTRACAO                 
+00359001 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00322937 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00119096 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00220804 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00466511 000.0 PE BELO JARDIM                                        LETRAS                        
+00429272 000.0 DF BRASILIA                                           ECONOMIA                      
+00208120 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00349557 000.0 DF BRASILIA                                           ECONOMIA                      
+00263895 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00450882 000.0 PE BELO JARDIM                                        LETRAS                        
+00267584 000.0 SP SAO PAULO                                          ECONOMIA                      
+00129389 000.0 PE BELO JARDIM                                        LETRAS                        
+00125614 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00101012 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00183370 000.0 PE BELO JARDIM                                        LETRAS                        
+00425811 000.0 PE BELO JARDIM                                        LETRAS                        
+00175802 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00087173 000.0 PE BELO JARDIM                                        LETRAS                        
+00243822 000.0 PE BELO JARDIM                                        LETRAS                        
+00018874 000.0 AM MANAUS                                             ADMINISTRACAO                 
+00430594 000.0 MT JACIARA                                            ADMINISTRACAO                 
+00229785 000.0 SP RIBEIRAO PRETO                                     ECONOMIA                      
+00375392 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00386376 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00052025 000.0 BA SALVADOR                                           CIENCIAS CONTABEIS            
+00063287 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00262126 000.0 PE BELO JARDIM                                        LETRAS                        
+00346962 000.0 PE BELO JARDIM                                        LETRAS                        
+00274242 000.0 PE BELO JARDIM                                        LETRAS                        
+00238374 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00334436 000.0 PE BELO JARDIM                                        LETRAS                        
+00053063 000.0 SP SAO PAULO                                          ECONOMIA                      
+00128172 000.0 DF BRASILIA                                           ECONOMIA                      
+00297988 000.0 PE BELO JARDIM                                        LETRAS                        
+00107430 000.0 RJ DUQUE DE CAXIAS                                    CIENCIAS CONTABEIS            
+00259826 000.0 AM MANAUS                                             ADMINISTRACAO                 
+00274036 000.0 PE BELO JARDIM                                        LETRAS                        
+00020081 000.0 SP ASSIS                                              ADMINISTRACAO                 
+00140800 000.0 DF BRASILIA                                           ECONOMIA                      
+00243534 000.0 PE BELO JARDIM                                        LETRAS                        
+00371026 000.0 DF BRASILIA                                           ECONOMIA                      
+00352323 000.0 AM MANAUS                                             ADMINISTRACAO                 
+00338582 000.0 SP ASSIS                                              ADMINISTRACAO                 
+00048039 000.0 SP ASSIS                                              ADMINISTRACAO                 
+00220629 000.0 MG PEDRO LEOPOLDO                                     LETRAS                        
+00351937 000.0 PE BELEM DE SAO FRANCISCO                             LETRAS                        
+00463175 000.0 SP SAO PAULO                                          ECONOMIA                      
+00010059 000.0 PE BELEM DE SAO FRANCISCO                             LETRAS                        
+00110214 000.0 PE BELEM DE SAO FRANCISCO                             LETRAS                        
+00136243 000.0 SP ASSIS                                              ADMINISTRACAO                 
+00403155 000.0 SP ASSIS                                              ADMINISTRACAO                 
+00379001 000.0 PE BELEM DE SAO FRANCISCO                             LETRAS                        
+00149460 000.0 PE BELEM DE SAO FRANCISCO                             LETRAS                        
+00089878 000.0 SP ITAPETININGA                                       CIENCIAS CONTABEIS            
+00164481 000.0 SP RIBEIRAO PRETO                                     ECONOMIA                      
+00343778 000.0 MS DOURADOS                                           LETRAS                        
+00311216 000.0 MS DOURADOS                                           LETRAS                        
+00021607 000.0 PR GUARAPUAVA                                         GEOGRAFIA                     
+00213157 000.0 MS CAMPO GRANDE                                       LETRAS                        
+00235279 000.0 SP BEBEDOURO                                          ADMINISTRACAO                 
+00273019 000.0 AM MANAUS                                             ADMINISTRACAO                 
+00387675 000.0 SP BEBEDOURO                                          ADMINISTRACAO                 
+00153819 000.0 MS CAMPO GRANDE                                       LETRAS                        
+00378158 000.0 MS CAMPO GRANDE                                       LETRAS                        
+00441364 000.0 DF BRASILIA                                           ECONOMIA                      
+00406786 000.0 SP BEBEDOURO                                          ADMINISTRACAO                 
+00325480 000.0 SP BEBEDOURO                                          ADMINISTRACAO                 
+00295848 000.0 AM MANAUS                                             ADMINISTRACAO                 
+00016953 000.0 SP SAO PAULO                                          ECONOMIA                      
+00078494 000.0 SP SAO PAULO                                          ECONOMIA                      
+00059427 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00301622 000.0 PR CURITIBA                                           GEOGRAFIA                     
+00386892 000.0 SP OSASCO                                             CIENCIAS CONTABEIS            
+00111054 000.0 SP SAO PAULO                                          ECONOMIA                      
+00172724 000.0 SP OSASCO                                             CIENCIAS CONTABEIS            
+00134688 000.0 MG BARBACENA                                          MEDICINA                      
+00184729 000.0 DF BRASILIA                                           ECONOMIA                      
+00273044 000.0 MS CAMPO GRANDE                                       LETRAS                        
+00280725 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00195746 000.0 AM MANAUS                                             ADMINISTRACAO                 
+00461483 000.0 DF BRASILIA                                           ECONOMIA                      
+00422559 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00269183 000.0 SP SAO PAULO                                          CIENCIAS CONTABEIS            
+00011758 000.0 DF BRASILIA                                           ECONOMIA                      
+00275267 000.0 DF BRASILIA                                           ECONOMIA                      
+00411593 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00139435 000.0 SP BEBEDOURO                                          ADMINISTRACAO                 
+00412895 000.0 SP SAO BERNARDO DO CAMPO                              CIENCIAS CONTABEIS            
+00215165 000.0 SP ITATIBA                                            LETRAS                        
+00295022 000.0 SP SAO PAULO                                          CIENCIAS CONTABEIS            
+00001486 000.0 AM MANAUS                                             ADMINISTRACAO                 
+00034150 000.0 SP SAO PAULO                                          ECONOMIA                      
+00166344 000.0 SP ITATIBA                                            LETRAS                        
+00446265 000.0 SP ITATIBA                                            LETRAS                        
+00122977 000.0 SP ITATIBA                                            LETRAS                        
+00069329 000.0 SP HORTOLANDIA                                        ADMINISTRACAO                 
+00360987 000.0 SP SAO PAULO                                          CIENCIAS CONTABEIS            
+00455994 000.0 SP ITATIBA                                            LETRAS                        
+00451935 000.0 SP ITATIBA                                            LETRAS                        
+00188241 000.0 PR CURITIBA                                           GEOGRAFIA                     
+00257230 000.0 SP ITATIBA                                            LETRAS                        
+00268250 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00418600 000.0 DF BRASILIA                                           ECONOMIA                      
+00273076 000.0 AM MANAUS                                             ADMINISTRACAO                 
+00415366 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00126475 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00351682 000.0 AM MANAUS                                             ADMINISTRACAO                 
+00384190 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00224170 000.0 SP HORTOLANDIA                                        ADMINISTRACAO                 
+00090608 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00100675 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00438362 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00369678 000.0 SP RIBEIRAO PRETO                                     ECONOMIA                      
+00165792 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00243544 000.0 PR CURITIBA                                           GEOGRAFIA                     
+00283238 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00317470 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00219752 000.0 PI PARNAIBA                                           ADMINISTRACAO                 
+00421985 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00142229 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00235506 000.0 SP SAO PAULO                                          ECONOMIA                      
+00028564 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00288795 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00441804 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00189357 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00006930 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00250101 000.0 SP SAO PAULO                                          CIENCIAS CONTABEIS            
+00364863 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00030540 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00065004 000.0 CE FORTALEZA                                          ADMINISTRACAO                 
+00437589 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00099183 000.0 PI PARNAIBA                                           ADMINISTRACAO                 
+00223281 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00115970 000.0 PI PARNAIBA                                           ADMINISTRACAO                 
+00083845 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00243092 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00338323 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00362222 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00331423 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00016211 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00154270 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00381159 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00260427 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00408842 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00077706 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00035591 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00329580 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00384614 000.0 PI TERESINA                                           ADMINISTRACAO                 
+00104577 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00397597 000.0 DF BRASILIA                                           ECONOMIA                      
+00415030 000.0 PI TERESINA                                           ADMINISTRACAO                 
+00282716 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00017396 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00386574 000.0 PI PARNAIBA                                           ADMINISTRACAO                 
+00092727 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00085000 000.0 MG MACHADO                                            CIENCIAS BIOLOGICAS           
+00040610 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00314014 000.0 DF BRASILIA                                           ECONOMIA                      
+00255664 000.0 PI TERESINA                                           ADMINISTRACAO                 
+00290914 000.0 MG BELO HORIZONTE                                     ADMINISTRACAO                 
+00262842 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00164261 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00463703 000.0 TO PALMAS                                             CIENCIAS CONTABEIS            
+00191592 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00210719 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00438012 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00024523 000.0 PR CURITIBA                                           GEOGRAFIA                     
+00119804 000.0 TO PALMAS                                             CIENCIAS CONTABEIS            
+00027495 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00278268 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00151483 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00295365 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00222660 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00346771 000.0 TO PALMAS                                             CIENCIAS CONTABEIS            
+00039840 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00110632 000.0 TO PALMAS                                             CIENCIAS CONTABEIS            
+00250548 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00090529 000.0 PI TERESINA                                           ADMINISTRACAO                 
+00084818 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00381072 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00397299 000.0 PR CURITIBA                                           GEOGRAFIA                     
+00306628 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00146484 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00323306 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00373904 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00093946 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00026484 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00036744 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00397020 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00230441 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00353583 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00338456 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00326810 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00046920 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00218374 000.0 BA FEIRA DE SANTANA                                   LETRAS                        
+00327451 000.0 SP TAUBATE                                            LETRAS                        
+00391621 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00337593 000.0 SP TAUBATE                                            LETRAS                        
+00401158 000.0 SP TAUBATE                                            LETRAS                        
+00150926 000.0 SP TAUBATE                                            LETRAS                        
+00286258 000.0 DF BRASILIA                                           ECONOMIA                      
+00158999 000.0 RS CANOAS                                             CIENCIAS CONTABEIS            
+00005099 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00308736 000.0 SP TAUBATE                                            LETRAS                        
+00415425 000.0 SP TAUBATE                                            LETRAS                        
+00427056 000.0 SP TAUBATE                                            LETRAS                        
+00400574 000.0 SP TAUBATE                                            LETRAS                        
+00194557 000.0 SP TAUBATE                                            LETRAS                        
+00017924 000.0 SP TAUBATE                                            LETRAS                        
+00364169 000.0 SP TAUBATE                                            LETRAS                        
+00401063 000.0 SP TAUBATE                                            LETRAS                        
+00452992 000.0 DF BRASILIA                                           ECONOMIA                      
+00133165 000.0 SP TAUBATE                                            LETRAS                        
+00092977 000.0 SP TAUBATE                                            LETRAS                        
+00061197 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00298100 000.0 MG MACHADO                                            CIENCIAS BIOLOGICAS           
+00278844 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00134708 000.0 RJ SAO GONCALO                                        LETRAS                        
+00112194 000.0 MG VICOSA                                             ADMINISTRACAO                 
+00058400 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00146033 000.0 MG MACHADO                                            CIENCIAS BIOLOGICAS           
+00013788 000.0 RJ SAO GONCALO                                        LETRAS                        
+00443457 000.0 RS CANOAS                                             CIENCIAS CONTABEIS            
+00150193 000.0 RJ SAO GONCALO                                        LETRAS                        
+00155046 000.0 MT VARZEA GRANDE                                      ADMINISTRACAO                 
+00073080 000.0 RO PORTO VELHO                                        ADMINISTRACAO                 
+00237108 000.0 DF BRASILIA                                           ECONOMIA                      
+00088872 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00155608 000.0 RJ SAO GONCALO                                        LETRAS                        
+00110621 000.0 MG VICOSA                                             ADMINISTRACAO                 
+00371835 000.0 RO PORTO VELHO                                        ADMINISTRACAO                 
+00460178 000.0 RJ SAO GONCALO                                        LETRAS                        
+00462318 000.0 DF BRASILIA                                           ECONOMIA                      
+00232164 000.0 DF BRASILIA                                           ECONOMIA                      
+00040513 000.0 RJ SAO GONCALO                                        LETRAS                        
+00151438 000.0 PE OLINDA                                             GEOGRAFIA                     
+00175421 000.0 RO PORTO VELHO                                        ADMINISTRACAO                 
+00103706 000.0 BA SALVADOR                                           CIENCIAS CONTABEIS            
+00074550 000.0 PE OLINDA                                             GEOGRAFIA                     
+00187111 000.0 MG VICOSA                                             ADMINISTRACAO                 
+00276190 000.0 RO PORTO VELHO                                        ADMINISTRACAO                 
+00188954 000.0 RO PORTO VELHO                                        ADMINISTRACAO                 
+00015647 000.0 RO PORTO VELHO                                        ADMINISTRACAO                 
+00050375 000.0 DF BRASILIA                                           ECONOMIA                      
+00450654 000.0 RO PORTO VELHO                                        ADMINISTRACAO                 
+00170689 000.0 RO PORTO VELHO                                        ADMINISTRACAO                 
+00343420 000.0 DF BRASILIA                                           ECONOMIA                      
+00429358 000.0 BA SALVADOR                                           CIENCIAS CONTABEIS            
+00467600 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00432714 000.0 RO PORTO VELHO                                        ADMINISTRACAO                 
+00144030 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00024546 000.0 RO PORTO VELHO                                        ADMINISTRACAO                 
+00012484 000.0 SP ITARARE                                            CIENCIAS CONTABEIS            
+00208587 000.0 RO PORTO VELHO                                        ADMINISTRACAO                 
+00431476 000.0 RO PORTO VELHO                                        ADMINISTRACAO                 
+00237196 000.0 RJ SAO GONCALO                                        LETRAS                        
+00201369 000.0 RO PORTO VELHO                                        ADMINISTRACAO                 
+00176824 000.0 SP SUMARE                                             ADMINISTRACAO                 
+00249498 000.0 SP SUMARE                                             ADMINISTRACAO                 
+00074466 000.0 SP SUMARE                                             ADMINISTRACAO                 
+00021599 000.0 SP ITAPEVA                                            LETRAS                        
+00338952 000.0 SP ITARARE                                            CIENCIAS CONTABEIS            
+00029719 000.0 SP ITAPEVA                                            LETRAS                        
+00439510 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00215774 000.0 SP SUMARE                                             ADMINISTRACAO                 
+00333652 000.0 SP SUMARE                                             ADMINISTRACAO                 
+00027178 000.0 BA SALVADOR                                           CIENCIAS CONTABEIS            
+00421761 000.0 DF BRASILIA                                           ECONOMIA                      
+00281409 000.0 SP ITAPEVA                                            LETRAS                        
+00174893 000.0 DF BRASILIA                                           ECONOMIA                      
+00090097 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00014913 000.0 MT VARZEA GRANDE                                      ADMINISTRACAO                 
+00100749 000.0 SP ITAPEVA                                            LETRAS                        
+00213516 000.0 AL MACEIO                                             ADMINISTRACAO                 
+00310803 000.0 SP ITAPEVA                                            LETRAS                        
+00051737 000.0 SP ITAPEVA                                            LETRAS                        
+00424328 000.0 SC CACADOR                                            CIENCIAS CONTABEIS            
+00321623 000.0 AL MACEIO                                             ADMINISTRACAO                 
+00393938 000.0 SP ITAPEVA                                            LETRAS                        
+00303395 000.0 BA SALVADOR                                           CIENCIAS CONTABEIS            
+00047731 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00294450 000.0 PR CORNELIO PROCOPIO                                  ECONOMIA                      
+00296954 000.0 SP ITAPEVA                                            LETRAS                        
+00150587 000.0 MT VARZEA GRANDE                                      ADMINISTRACAO                 
+00285921 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00035300 000.0 SC MAFRA                                              CIENCIAS CONTABEIS            
+00321961 000.0 MG VICOSA                                             ADMINISTRACAO                 
+00345255 000.0 RJ BELFORD ROXO                                       ADMINISTRACAO                 
+00419330 000.0 SC MAFRA                                              CIENCIAS CONTABEIS            
+00138892 000.0 RJ BELFORD ROXO                                       ADMINISTRACAO                 
+00020107 000.0 SP ITAPEVA                                            LETRAS                        
+00017631 000.0 RJ BELFORD ROXO                                       ADMINISTRACAO                 
+00244396 000.0 PR CORNELIO PROCOPIO                                  ECONOMIA                      
+00045496 000.0 MG VICOSA                                             ADMINISTRACAO                 
+00077114 000.0 SP MOGI-MIRIM                                         ADMINISTRACAO                 
+00449305 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00303873 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00420313 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00062719 000.0 PR CORNELIO PROCOPIO                                  ECONOMIA                      
+00281786 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00350210 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00071315 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00445310 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00438896 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00010431 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00404590 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00043710 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00308071 000.0 PE SERRA TALHADA                                      LETRAS                        
+00012918 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00260881 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00113748 000.0 SP LORENA                                             GEOGRAFIA                     
+00027668 000.0 PE SERRA TALHADA                                      LETRAS                        
+00012427 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00393914 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00013180 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00462076 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00221054 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00337340 000.0 PE SERRA TALHADA                                      LETRAS                        
+00139224 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00415270 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00046791 000.0 PR UMUARAMA                                           CIENCIAS CONTABEIS            
+00170498 000.0 SP LORENA                                             GEOGRAFIA                     
+00272642 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00248707 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00433582 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00455137 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00102873 000.0 DF BRASILIA                                           ADMINISTRACAO                 
+00425375 000.0 PR CORNELIO PROCOPIO                                  ECONOMIA                      
+00470311 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00223107 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00105706 000.0 PR CURITIBA                                           ECONOMIA                      
+00094945 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00470850 000.0 PE SERRA TALHADA                                      LETRAS                        
+00266148 000.0 BA SALVADOR                                           CIENCIAS CONTABEIS            
+00261200 000.0 MS PARANAIBA                                          ADMINISTRACAO                 
+00202929 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00393697 000.0 PE SERRA TALHADA                                      LETRAS                        
+00460269 000.0 MS PARANAIBA                                          ADMINISTRACAO                 
+00428761 000.0 BA SALVADOR                                           CIENCIAS CONTABEIS            
+00075813 000.0 MS PARANAIBA                                          ADMINISTRACAO                 
+00150036 000.0 PR CURITIBA                                           ECONOMIA                      
+00384150 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00342292 000.0 PR CURITIBA                                           ADMINISTRACAO                 
+00273968 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00305837 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00255489 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00290635 000.0 PR TOLEDO                                             CIENCIAS CONTABEIS            
+00335435 000.0 PR CURITIBA                                           ADMINISTRACAO                 
+00139627 000.0 PR CURITIBA                                           ADMINISTRACAO                 
+00098672 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00041856 000.0 PR CURITIBA                                           ADMINISTRACAO                 
+00097463 000.0 RS CANOAS                                             LETRAS                        
+00009303 000.0 RS CANOAS                                             LETRAS                        
+00452481 000.0 PR CURITIBA                                           ADMINISTRACAO                 
+00104866 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00415496 000.0 RS PELOTAS                                            LETRAS                        
+00440834 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00335303 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00352247 000.0 SP CAMPINAS                                           ECONOMIA                      
+00262581 000.0 SP CAMPINAS                                           ECONOMIA                      
+00192251 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00337849 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00091130 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00297568 000.0 PR TOLEDO                                             CIENCIAS CONTABEIS            
+00146133 000.0 PR CURITIBA                                           ECONOMIA                      
+00387306 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00051896 000.0 SP ARARAQUARA                                         ECONOMIA                      
+00304235 000.0 PR CURITIBA                                           ADMINISTRACAO                 
+00467369 000.0 PR CURITIBA                                           ADMINISTRACAO                 
+00350481 000.0 RS PELOTAS                                            LETRAS                        
+00454876 000.0 RS PELOTAS                                            LETRAS                        
+00057265 000.0 RS PELOTAS                                            LETRAS                        
+00146037 000.0 RS PELOTAS                                            LETRAS                        
+00005663 000.0 PR CURITIBA                                           ADMINISTRACAO                 
+00072317 000.0 PR ROLANDIA                                           CIENCIAS CONTABEIS            
+00204803 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00065351 000.0 RS PELOTAS                                            LETRAS                        
+00247023 000.0 AP MACAPA                                             GEOGRAFIA                     
+00307184 000.0 PR CURITIBA                                           ADMINISTRACAO                 
+00348126 000.0 AP MACAPA                                             GEOGRAFIA                     
+00069078 000.0 RS OSORIO                                             LETRAS                        
+00240584 000.0 AP MACAPA                                             GEOGRAFIA                     
+00051571 000.0 AP MACAPA                                             GEOGRAFIA                     
+00105779 000.0 AP MACAPA                                             GEOGRAFIA                     
+00109012 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00342560 000.0 AP MACAPA                                             GEOGRAFIA                     
+00463640 000.0 AP MACAPA                                             GEOGRAFIA                     
+00374893 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00271926 000.0 AP MACAPA                                             GEOGRAFIA                     
+00206966 000.0 AP MACAPA                                             GEOGRAFIA                     
+00462642 000.0 AP MACAPA                                             GEOGRAFIA                     
+00424848 000.0 AP MACAPA                                             GEOGRAFIA                     
+00124797 000.0 AP MACAPA                                             GEOGRAFIA                     
+00273022 000.0 AP MACAPA                                             GEOGRAFIA                     
+00206581 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00405995 000.0 AP MACAPA                                             GEOGRAFIA                     
+00211580 000.0 AP MACAPA                                             GEOGRAFIA                     
+00453292 000.0 AP MACAPA                                             GEOGRAFIA                     
+00379710 000.0 AP MACAPA                                             GEOGRAFIA                     
+00205324 000.0 AP MACAPA                                             GEOGRAFIA                     
+00063703 000.0 PR CURITIBA                                           ADMINISTRACAO                 
+00250611 000.0 AP MACAPA                                             GEOGRAFIA                     
+00130886 000.0 AP MACAPA                                             GEOGRAFIA                     
+00017755 000.0 AP MACAPA                                             GEOGRAFIA                     
+00455399 000.0 AP MACAPA                                             GEOGRAFIA                     
+00333242 000.0 AP MACAPA                                             GEOGRAFIA                     
+00470990 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00046085 000.0 AP MACAPA                                             GEOGRAFIA                     
+00325985 000.0 AP MACAPA                                             GEOGRAFIA                     
+00058818 000.0 AP MACAPA                                             GEOGRAFIA                     
+00409482 000.0 AP MACAPA                                             GEOGRAFIA                     
+00436675 000.0 AP MACAPA                                             GEOGRAFIA                     
+00052231 000.0 AP MACAPA                                             GEOGRAFIA                     
+00011327 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00314811 000.0 AP MACAPA                                             GEOGRAFIA                     
+00428173 000.0 AP MACAPA                                             GEOGRAFIA                     
+00009709 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00165424 000.0 AP MACAPA                                             GEOGRAFIA                     
+00283649 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00040267 000.0 AP MACAPA                                             GEOGRAFIA                     
+00417852 000.0 AP MACAPA                                             GEOGRAFIA                     
+00430397 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00356671 000.0 PR CURITIBA                                           ECONOMIA                      
+00295257 000.0 AP MACAPA                                             GEOGRAFIA                     
+00227506 000.0 AP MACAPA                                             GEOGRAFIA                     
+00341318 000.0 AP MACAPA                                             GEOGRAFIA                     
+00412010 000.0 AP MACAPA                                             GEOGRAFIA                     
+00106875 000.0 AP MACAPA                                             GEOGRAFIA                     
+00291347 000.0 AP MACAPA                                             GEOGRAFIA                     
+00301920 000.0 AP MACAPA                                             GEOGRAFIA                     
+00308661 000.0 AP MACAPA                                             GEOGRAFIA                     
+00071000 000.0 AP MACAPA                                             GEOGRAFIA                     
+00265302 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00073428 000.0 AP MACAPA                                             GEOGRAFIA                     
+00308523 000.0 AP MACAPA                                             GEOGRAFIA                     
+00086741 000.0 AP MACAPA                                             GEOGRAFIA                     
+00048917 000.0 RS OSORIO                                             LETRAS                        
+00367465 000.0 AP MACAPA                                             GEOGRAFIA                     
+00322295 000.0 RS OSORIO                                             LETRAS                        
+00165849 000.0 AP MACAPA                                             GEOGRAFIA                     
+00188542 000.0 AP MACAPA                                             GEOGRAFIA                     
+00298831 000.0 AP MACAPA                                             GEOGRAFIA                     
+00044412 000.0 AP MACAPA                                             GEOGRAFIA                     
+00383609 000.0 PR ROLANDIA                                           CIENCIAS CONTABEIS            
+00361094 000.0 AP MACAPA                                             GEOGRAFIA                     
+00187056 000.0 PR MARINGA                                            ECONOMIA                      
+00141989 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00319752 000.0 AP MACAPA                                             GEOGRAFIA                     
+00031165 000.0 AP MACAPA                                             GEOGRAFIA                     
+00244310 000.0 AP MACAPA                                             GEOGRAFIA                     
+00404246 000.0 AP MACAPA                                             GEOGRAFIA                     
+00223659 000.0 AP MACAPA                                             GEOGRAFIA                     
+00069387 000.0 RS OSORIO                                             LETRAS                        
+00176246 000.0 AP MACAPA                                             GEOGRAFIA                     
+00286823 000.0 RS OSORIO                                             LETRAS                        
+00290475 000.0 AP MACAPA                                             GEOGRAFIA                     
+00359793 000.0 PR LONDRINA                                           ADMINISTRACAO                 
+00236794 000.0 AP MACAPA                                             GEOGRAFIA                     
+00415719 000.0 AP MACAPA                                             GEOGRAFIA                     
+00004123 000.0 AP MACAPA                                             GEOGRAFIA                     
+00029001 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00328475 000.0 AP MACAPA                                             GEOGRAFIA                     
+00200960 000.0 PR CURITIBA                                           ECONOMIA                      
+00184508 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00436496 000.0 PR ROLANDIA                                           CIENCIAS CONTABEIS            
+00468267 000.0 PR CURITIBA                                           ADMINISTRACAO                 
+00324882 000.0 AP MACAPA                                             GEOGRAFIA                     
+00164998 000.0 AP MACAPA                                             GEOGRAFIA                     
+00235690 000.0 AP MACAPA                                             GEOGRAFIA                     
+00127326 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00144718 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00187251 000.0 AP MACAPA                                             GEOGRAFIA                     
+00388549 000.0 AP MACAPA                                             GEOGRAFIA                     
+00296202 000.0 AP MACAPA                                             GEOGRAFIA                     
+00405423 000.0 AP MACAPA                                             GEOGRAFIA                     
+00340438 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00143059 000.0 AP MACAPA                                             GEOGRAFIA                     
+00346092 000.0 AP MACAPA                                             GEOGRAFIA                     
+00017804 000.0 AP MACAPA                                             GEOGRAFIA                     
+00283295 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00466064 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00381748 000.0 AP MACAPA                                             GEOGRAFIA                     
+00103160 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00121490 000.0 AP MACAPA                                             GEOGRAFIA                     
+00003052 000.0 PR CASCAVEL                                           ADMINISTRACAO                 
+00096459 000.0 AP MACAPA                                             GEOGRAFIA                     
+00470490 000.0 AP MACAPA                                             GEOGRAFIA                     
+00061544 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00021857 000.0 AP MACAPA                                             GEOGRAFIA                     
+00231764 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00086134 000.0 PR PARANAGUA                                          LETRAS                        
+00138796 000.0 RS OSORIO                                             LETRAS                        
+00420987 000.0 AP MACAPA                                             GEOGRAFIA                     
+00033902 000.0 AP MACAPA                                             GEOGRAFIA                     
+00086222 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00246922 000.0 PR LONDRINA                                           CIENCIAS CONTABEIS            
+00385026 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00011373 000.0 AP MACAPA                                             GEOGRAFIA                     
+00404977 000.0 AP MACAPA                                             GEOGRAFIA                     
+00421231 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00018445 000.0 AP MACAPA                                             GEOGRAFIA                     
+00140642 000.0 AP MACAPA                                             GEOGRAFIA                     
+00416591 000.0 AP MACAPA                                             GEOGRAFIA                     
+00057324 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00391613 000.0 AP MACAPA                                             GEOGRAFIA                     
+00133335 000.0 AP MACAPA                                             GEOGRAFIA                     
+00226231 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00086023 000.0 AP MACAPA                                             GEOGRAFIA                     
+00460639 000.0 AP MACAPA                                             GEOGRAFIA                     
+00076918 000.0 AP MACAPA                                             GEOGRAFIA                     
+00327580 000.0 AP MACAPA                                             GEOGRAFIA                     
+00140708 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00024106 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00348404 000.0 AP MACAPA                                             GEOGRAFIA                     
+00314555 000.0 PR CURITIBA                                           ADMINISTRACAO                 
+00093169 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00079270 000.0 PR CASCAVEL                                           ADMINISTRACAO                 
+00121124 000.0 AP MACAPA                                             GEOGRAFIA                     
+00130911 000.0 PR CURITIBA                                           ADMINISTRACAO                 
+00276929 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00346893 000.0 PR CURITIBA                                           ECONOMIA                      
+00417332 000.0 SP SANTA CRUZ DO RIO PARDO                            LETRAS                        
+00048163 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00062927 000.0 AP MACAPA                                             GEOGRAFIA                     
+00425888 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00124825 000.0 SP MARILIA                                            CIENCIAS CONTABEIS            
+00181742 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00312111 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00200707 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00376771 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00312484 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00464430 000.0 RS SANTA MARIA                                        CIENCIAS CONTABEIS            
+00352195 000.0 PR CASCAVEL                                           ADMINISTRACAO                 
+00286995 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00373074 000.0 RS SANTA MARIA                                        CIENCIAS CONTABEIS            
+00316470 000.0 AL MACEIO                                             LETRAS                        
+00390795 000.0 RS SANTA MARIA                                        CIENCIAS CONTABEIS            
+00330488 000.0 AL MACEIO                                             LETRAS                        
+00227965 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00015011 000.0 SP DRACENA                                            ADMINISTRACAO                 
+00084252 000.0 AL MACEIO                                             LETRAS                        
+00179919 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00009242 000.0 AL MACEIO                                             LETRAS                        
+00093493 000.0 PR CURITIBA                                           ECONOMIA                      
+00451619 000.0 MS CAMPO GRANDE                                       ECONOMIA                      
+00330044 000.0 PR CURITIBA                                           ADMINISTRACAO                 
+00193807 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00393818 000.0 TO ARAGUAINA                                          GEOGRAFIA                     
+00365015 000.0 RS SANTIAGO                                           CIENCIAS CONTABEIS            
+00285736 000.0 RS CERRO LARGO                                        CIENCIAS CONTABEIS            
+00017482 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00363336 000.0 PR CURITIBA                                           ECONOMIA                      
+00265260 000.0 AL MACEIO                                             LETRAS                        
+00215807 000.0 SP SAO ROQUE                                          ADMINISTRACAO                 
+00330301 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00017506 000.0 SP SAO ROQUE                                          ADMINISTRACAO                 
+00347923 000.0 SP SAO ROQUE                                          ADMINISTRACAO                 
+00345072 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00104213 000.0 SP SAO ROQUE                                          ADMINISTRACAO                 
+00173963 000.0 SP SAO ROQUE                                          ADMINISTRACAO                 
+00342806 000.0 SP SAO ROQUE                                          ADMINISTRACAO                 
+00289304 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00226086 000.0 SP SAO ROQUE                                          ADMINISTRACAO                 
+00404502 000.0 AL MACEIO                                             LETRAS                        
+00075336 000.0 MG ALEM PARAIBA                                       LETRAS                        
+00442530 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00303822 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00420969 000.0 SP SAO ROQUE                                          ADMINISTRACAO                 
+00148269 000.0 SP SAO ROQUE                                          ADMINISTRACAO                 
+00050994 000.0 SP SAO ROQUE                                          ADMINISTRACAO                 
+00400579 000.0 SP MOGI DAS CRUZES                                    CIENCIAS CONTABEIS            
+00103825 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00400505 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00105223 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00315670 000.0 SP SAO ROQUE                                          ADMINISTRACAO                 
+00060140 000.0 SP SAO ROQUE                                          ADMINISTRACAO                 
+00101604 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00232776 000.0 PR PARANAGUA                                          LETRAS                        
+00193900 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00375826 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00004416 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00453663 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00165919 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00321099 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00310964 000.0 MG ALEM PARAIBA                                       LETRAS                        
+00446905 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00433025 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00135113 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00446102 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00062287 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00097413 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00079139 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00459782 000.0 SP SAO PAULO                                          ADMINISTRACAO                 
+00233272 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00096632 000.0 MG ALEM PARAIBA                                       LETRAS                        
+00088047 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00168156 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00348197 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
+00046771 000.0 PR SAO JOSE DOS PINHAIS                               ADMINISTRACAO                 
+00319746 000.0 TO PORTO NACIONAL                                     GEOGRAFIA                     
